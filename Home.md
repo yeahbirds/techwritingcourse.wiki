@@ -51,5 +51,9 @@ embed video, well actually img thumbnail is arbitrary so dumplol again:
 <img src="https://github.com/yeahbirds/techwritingcourse/blob/main/dumplol.jpg" style="width:100%;">
 </a>
 </div>
+
+the above method kinda sucks because the link doesn't open in a new tab, and html just to wrap a link around an image is lame. that's not an embed... how about this:
+<iframe width="560" height="315" src="https://www.youtube.com/embed/sTiS0NDLGBg?si=utWfALfs2-NCWVxp" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 [don't email me](mailto:eatit@aol.com)
 
