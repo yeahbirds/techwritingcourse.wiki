@@ -10,3 +10,8 @@ already know this bro
 
 lol
 Welcome to the techwritingcourse wiki!
+
+#### table example
+|info|description|
+|---|---|
+|dude|nice|
