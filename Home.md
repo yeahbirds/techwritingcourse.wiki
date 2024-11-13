@@ -15,3 +15,4 @@ Welcome to the techwritingcourse wiki!
 |info|description|
 |---|---|
 |dude|nice|
+|boring|cool|
