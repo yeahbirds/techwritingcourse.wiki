@@ -1,4 +1,8 @@
-# Heading 1
+# Table of Contents
+1. [Topic 1](#Topic1)
+2. [Topic 2](#Topic2)
+
+# [Topic 1 my dude](#Topic1)
 
 some text
 
@@ -10,6 +14,8 @@ already know this bro
 
 lol
 Welcome to the techwritingcourse wiki!
+
+# [Topic 2 my dude](#Topic2)
 
 #### table example
 |info|description|
