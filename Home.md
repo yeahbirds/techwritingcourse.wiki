@@ -17,7 +17,7 @@ Welcome to the techwritingcourse wiki!
 |dude|nice|
 |boring|cool|
 
-![an image of a dump truck spilling rofls]()
+![an image of a dump truck spilling lols](https://github.com/yeahbirds/techwritingcourse/blob/main/dumplol.jpg)
 
 [don't email me](mailto:eatit@aol.com)
 
