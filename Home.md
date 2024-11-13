@@ -16,3 +16,4 @@ Welcome to the techwritingcourse wiki!
 |---|---|
 |dude|nice|
 |boring|cool|
+
