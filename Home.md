@@ -47,7 +47,7 @@ Welcome to the techwritingcourse wiki!
 
 embed video, well actually just the youtube thumbnail:
 <div align="left">
-<a href="https://youtu.be/sTiS0NDLGBg?si=8ELgmFwNh5L03E-C"  target="_blank">
+<a href="https://youtu.be/sTiS0NDLGBg?si=8ELgmFwNh5L03E-C" target="_blank">
 <img src="https://img.youtube.com/vi/sTiS0NDLGBg/0.jpg" style="width:100%;">
 </a>
 </div>
