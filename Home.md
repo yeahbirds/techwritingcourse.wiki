@@ -17,3 +17,5 @@ Welcome to the techwritingcourse wiki!
 |dude|nice|
 |boring|cool|
 
+[don't email me](mailto:eatit@aol.com)
+
