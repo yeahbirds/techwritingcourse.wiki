@@ -45,5 +45,11 @@ Welcome to the techwritingcourse wiki!
 
 ![an image of a dump truck spilling lols](https://github.com/yeahbirds/techwritingcourse/blob/main/dumplol.jpg)
 
+embed video, well actually img thumbnail is arbitrary so dumplol again:
+<div align="left">
+<a href="https://youtu.be/sTiS0NDLGBg?si=8ELgmFwNh5L03E-C">
+<img src="https://github.com/yeahbirds/techwritingcourse/blob/main/dumplol.jpg" style="width:100%;">
+</a>
+</div>
 [don't email me](mailto:eatit@aol.com)
 
