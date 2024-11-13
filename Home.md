@@ -17,5 +17,7 @@ Welcome to the techwritingcourse wiki!
 |dude|nice|
 |boring|cool|
 
+![an image of a dump truck spilling rofls]()
+
 [don't email me](mailto:eatit@aol.com)
 
